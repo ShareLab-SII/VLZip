@@ -1,0 +1,10 @@
+rouge_score==0.1.2
+transformers==4.49.0
+datasets==3.1.0
+accelerate==1.2.0
+peft==0.15.0
+flash_attn==2.7.4.post1
+torch==2.6.0
+torchvision==0.21.0
+qwen_vl_utils==0.0.10
+openai==1.73.0 # used for GPT-4 based summarization eval

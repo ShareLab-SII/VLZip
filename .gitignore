@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and results
+*.log
+*.csv
+wandb/
+runs/
+output/
+checkpoints/
+
+# Data
+*.jsonl
+*.json
+
+# Images/figures (uncomment if you don't want to track)
+# *.png
+# *.pdf
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Environment
+.env
+api.txt
