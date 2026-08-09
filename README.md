@@ -36,7 +36,7 @@ fine-tuning, and long-context adaptation — and evaluated on LongVLBench and MM
 1. Clone the repository:
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/ShareLab-SII/VLZip.git
 cd VLZip
 ```
 
