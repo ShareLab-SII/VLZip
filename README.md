@@ -9,7 +9,7 @@ Yuqi Zhang<sup>1,2,3</sup>, Cheng Chen<sup>3</sup>, Yuyu Guo<sup>1</sup>, Wenjie
 
 **ECCV 2026**
 
-[[`Paper`](TODO)] [[`Code`](https://github.com/ShareLab-SII/VLZip)] [[`Model`](https://huggingface.co/SII-BIU/VLZip-3B)]
+[[`Paper`](https://arxiv.org/abs/2608.08630)] [[`Code`](https://github.com/ShareLab-SII/VLZip)] [[`Model`](https://huggingface.co/SII-BIU/VLZip-3B)]
 </h4>
 </div>
 
