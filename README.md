@@ -2,14 +2,17 @@
 <h2>VLZip: Unified Visual and Textual Compression for Interleaved Long-Context Modeling</h2>
 <h4>
 
-Yuqi Zhang<sup>1,2,3</sup>, Cheng Chen<sup>3</sup>, Yuyu Guo<sup>1</sup>, Wenjie Yang<sup>3</sup>, Lingchen Meng<sup>1</sup>, Peng Di<sup>3</sup>, Hang Yu<sup>3</sup>, Zuxuan Wu<sup>1,2</sup>, Yu-Gang Jiang<sup>1</sup>
+Yuqi Zhang<sup>1,2,3,\*</sup>, Cheng Chen<sup>3,\*</sup>, Yuyu Guo<sup>1</sup>, Wenjie Yang<sup>3</sup>, Lingchen Meng<sup>1</sup>, Peng Di<sup>3</sup>, Hang Yu<sup>3</sup>, Zuxuan Wu<sup>1,2</sup>, Yu-Gang Jiang<sup>1</sup>
 
 <sup>1</sup>Shanghai Key Lab of Intell. Info. Processing, School of CS, Fudan University<br>
-<sup>2</sup>Shanghai Innovation Institute &nbsp;&nbsp; <sup>3</sup>Ant Group
+<sup>2</sup>Shanghai Innovation Institute<br>
+<sup>3</sup>Ant Group<br>
 
-**ECCV 2026**
+<sup>*</sup>Equal contribution.
 
-[[`Paper`](https://arxiv.org/abs/2608.08630)] [[`Code`](https://github.com/ShareLab-SII/VLZip)] [[`Model`](https://huggingface.co/SII-BIU/VLZip-3B)]
+[![arXiv](https://img.shields.io/badge/arXiv-2608.08630-b31b1b.svg)](https://arxiv.org/abs/2608.08630)
+[![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-FFD21E.svg)](https://huggingface.co/SII-BIU/VLZip-3B)
+[![LongVLBench](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-LongVLBench-FFD21E.svg)](https://huggingface.co/datasets/Zacks-Chen/LongVLBench)
 </h4>
 </div>
 
@@ -151,7 +154,9 @@ Each script has a few variables at the top to set:
 
 ### LongVLBench
 
-LongVLBench is available on HuggingFace: [Zacks-Chen/LongVLBench](https://huggingface.co/datasets/Zacks-Chen/LongVLBench/tree/main).
+[LongVLBench](https://huggingface.co/datasets/Zacks-Chen/LongVLBench) is our benchmark for evaluating long-context multimodal understanding over interleaved visual and textual sequences.
+
+Run inference with VLZip:
 
 ```bash
 cd vlzip
@@ -161,9 +166,7 @@ python eval/LongVLBench/run_infer_and_timing.py \
     --test_file_path /path/to/LongVLBench/QA_Task_Test.jsonl \
     --output_path results/longvlbench_results.jsonl
 ```
-
 Score the results with an LLM judge (gemini-2.5-flash by default; configure `API_URL`/`API_HEADERS`/`LLM_MODEL` in the script for your API provider):
-
 ```bash
 python eval/LongVLBench/run_evaluate_new2.py \
     -i results/longvlbench_results.jsonl \
@@ -186,9 +189,9 @@ python eval/MMLongBench/eval.py \
     --num_workers 16 --test_length 128
 ```
 
-
 ## Citation
 
+If you find **VLZip** or **LongVLBench** useful for your research, please consider citing our work:
 ```bibtex
 @inproceedings{vlzip,
   title     = {VLZip: Unified Visual and Textual Compression for Interleaved Long-Context Modeling},
@@ -197,7 +200,6 @@ python eval/MMLongBench/eval.py \
   year      = {2026}
 }
 ```
-
 
 ## Acknowledgements
 
